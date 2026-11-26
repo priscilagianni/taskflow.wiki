@@ -1,0 +1,13 @@
+<html>
+<body>
+<!--StartFragment--><h1><span>Plano de Testes</span></h1><h2><span>1. Objetivo</span></h2><p><span>Este plano de testes tem como objetivo validar as principais funcionalidades do TaskFlow, verificando o comportamento da aplicação, a comunicação com a API e a integridade das operações realizadas.</span></p><h2><span>2. Escopo dos testes</span></h2><p><span>Foram contemplados testes funcionais de interface e testes de API.</span></p><h3><span>Testes de interface (E2E)</span></h3><p><span>Realizados com Cypress para validar os principais fluxos de utilização do sistema.</span></p><h3><span>Testes de API</span></h3><p><span>Realizados com Postman para verificar os endpoints, códigos HTTP e respostas da API.</span></p><h2><span>3. Cenários automatizados com Cypress</span></h2>
+ID | Cenário | Resultado esperado
+-- | -- | --
+CT001 | Adicionar uma tarefa | Tarefa cadastrada e exibida na lista
+CT002 | Marcar tarefa como concluída | Tarefa atualizada com sucesso
+CT003 | Excluir uma tarefa | Tarefa removida da lista
+CT004 | Tentar adicionar tarefa vazia | Sistema apresenta mensagem de erro
+
+<h2><span>5. Tipos de testes aplicados</span></h2><ul><li><p><span>Testes funcionais.</span></p></li><li><p><span>Testes positivos.</span></p></li><li><p><span>Testes negativos.</span></p></li><li><p><span>Testes de API.</span></p></li><li><p><span>Testes automatizados de interface.</span></p></li><li><p><span>Validação de códigos de resposta HTTP.</span></p></li></ul><h2><span>6. Resultado das execuções</span></h2><h3><span>Cypress</span></h3><p><strong><span>Resultado:</span></strong><span> 4 de 4 cenários automatizados aprovados.</span></p><h3><span>Postman</span></h3><p><span>A coleção foi criada com sete requisições para validar as operações principais da API e seus cenários negativos.</span></p><h2><span>7. Ferramentas utilizadas</span></h2><ul><li><p><span>Cypress</span></p></li><li><p><span>Postman</span></p></li><li><p><span>Newman</span></p></li><li><p><span>Node.js</span></p></li><li><p><span>Express</span></p></li><li><p><span>SQLite</span></p></li></ul><h2><span>8. Conclusão</span></h2><p><span>Os testes automatizados de interface executados apresentaram resultados positivos nos quatro cenários implementados.</span></p><p><span>O projeto permitiu aplicar conceitos de Quality Assurance, validação funcional, testes de API e automação E2E em uma aplicação web integrada.</span></p><!--EndFragment-->
+</body>
+</html>
