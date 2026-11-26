@@ -12,7 +12,7 @@ Para executar o TaskFlow localmente, é necessário ter instalado:
 ## Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU_USUARIO/TaskFlow.git
+git clone https://github.com/priscilagianni/TaskFlow.git
 ```
 
 Entre na pasta do projeto:
